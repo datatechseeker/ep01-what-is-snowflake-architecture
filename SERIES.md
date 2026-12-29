@@ -46,11 +46,7 @@ flowchart TB
 
 ## How to run
 
-```bash
-git clone https://github.com/deept-agl/snowflake-fundamentals.git
-```
-
-Or inside Snowflake: Snowsight > **Projects > Workspaces > From Git repository**, paste this repo's URL, open the episode folder and run the files in order.
+Inside Snowflake: Snowsight > **Projects > Workspaces > From Git repository**, paste this repo's URL, open the episode folder and run the files in order.
 
 **Episode 01 run order**
 
@@ -93,12 +89,3 @@ DROP WAREHOUSE IF EXISTS FUND_WH;
 - Micro-partitions, clustering depth and partition pruning
 - Result cache vs warehouse cache vs metadata
 - Reading Query Profile
-## More from DeeptiBuilds
-
-I build real Snowflake, data engineering and Gen AI projects every week and share the code here.
-
-[![YouTube](https://img.shields.io/badge/YouTube-@DeeptiBuilds-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@DeeptiBuilds)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deepti%20Agrawal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deeptiagrawal29)
-[![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@deepti.agl2912)
-
-If this helped, a ⭐ on the repo helps other people find it.
